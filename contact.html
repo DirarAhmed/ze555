@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع المدربة زينب - ابدأ رحلتك في عالم التداول اليوم">
+    <title>تواصل معنا - المدربة زينب</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .navbar-menu {
+            flex-direction: row-reverse;
+        }
+
+        .page-hero {
+            background: var(--gradient-primary);
+            padding: 120px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            margin-top: var(--spacing-3xl);
+        }
+
+        .contact-form {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-3xl);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-xl);
+        }
+
+        .info-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-xl);
+            box-shadow: var(--shadow-md);
+            display: flex;
+            align-items: flex-start;
+            gap: var(--spacing-md);
+            transition: all var(--transition-base);
+        }
+
+        .info-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .info-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-3xl);
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            margin-bottom: var(--spacing-xs);
+            font-size: var(--text-xl);
+        }
+
+        .info-content p {
+            margin: 0;
+            color: var(--gray-600);
+        }
+
+        .form-success {
+            display: none;
+            background: var(--success);
+            color: var(--white);
+            padding: var(--spacing-md);
+            border-radius: var(--radius-md);
+            margin-bottom: var(--spacing-md);
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .navbar-menu {
+                right: -100%;
+                left: auto;
+            }
+
+            .navbar-menu.active {
+                right: 0;
+            }
+
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: var(--spacing-xl);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">المدربة زينب</div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المدربة</a></li>
+                <li><a href="students.html">المتدربين</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="resources.html">موارد مجانية</a></li>
+                <li><a href="testimonials.html">آراء الطلاب</a></li>
+                <li><a href="contact.html" class="active">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>تواصل معنا</h1>
+            <p style="font-size: var(--text-xl); max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                نحن هنا للإجابة على جميع استفساراتك ومساعدتك في بدء رحلتك
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2 style="margin-bottom: var(--spacing-md);">أرسل لنا رسالة</h2>
+                    <p style="margin-bottom: var(--spacing-xl); color: var(--gray-600);">
+                        املأ النموذج أدناه وسنتواصل معك في أقرب وقت ممكن
+                    </p>
+
+                    <div class="form-success" id="formSuccess">
+                        ✓ تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.
+                    </div>
+
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label class="form-label">الاسم الكامل *</label>
+                            <input type="text" class="form-input" id="name" required placeholder="أدخل اسمك الكامل">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">البريد الإلكتروني *</label>
+                            <input type="email" class="form-input" id="email" required placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">رقم الهاتف *</label>
+                            <input type="tel" class="form-input" id="phone" required placeholder="+966 XX XXX XXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">الموضوع *</label>
+                            <select class="form-select" id="subject" required>
+                                <option value="">اختر الموضوع</option>
+                                <option value="training">الاستفسار عن الدورات التدريبية</option>
+                                <option value="pricing">الأسعار والباقات</option>
+                                <option value="support">الدعم الفني</option>
+                                <option value="partnership">فرص الشراكة</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">مستوى الخبرة</label>
+                            <select class="form-select" id="experience">
+                                <option value="">اختر مستوى خبرتك</option>
+                                <option value="beginner">مبتدئ - لا خبرة سابقة</option>
+                                <option value="intermediate">متوسط - لدي بعض الخبرة</option>
+                                <option value="advanced">متقدم - خبرة جيدة</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label">الرسالة *</label>
+                            <textarea class="form-textarea" id="message" required
+                                placeholder="اكتب رسالتك هنا..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h3>البريد الإلكتروني</h3>
+                            <p>info@zainabtrading.com</p>
+                            <p>support@zainabtrading.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <div class="info-content">
+                            <h3>الهاتف</h3>
+                            <p>+966 XX XXX XXXX</p>
+                            <p style="font-size: var(--text-sm); color: var(--gray-500);">
+                                الأحد - الخميس: 9:00 ص - 6:00 م
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>الموقع</h3>
+                            <p>الرياض، المملكة العربية السعودية</p>
+                            <p style="font-size: var(--text-sm); color: var(--gray-500);">
+                                نقدم خدماتنا عن بعد لجميع أنحاء العالم
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h3>ساعات العمل</h3>
+                            <p>الأحد - الخميس: 9:00 ص - 6:00 م</p>
+                            <p>الجمعة - السبت: مغلق</p>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="background: var(--gradient-primary); color: var(--white); padding: var(--spacing-xl);">
+                        <h3 style="color: var(--white); margin-bottom: var(--spacing-md);">تابعنا على وسائل التواصل</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin-bottom: var(--spacing-md);">
+                            ابق على اطلاع بأحدث النصائح والاستراتيجيات
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">📘</a>
+                            <a href="#" class="social-link">📷</a>
+                            <a href="#" class="social-link">🐦</a>
+                            <a href="#" class="social-link">💼</a>
+                            <a href="#" class="social-link">📺</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الأسئلة الشائعة</h2>
+                <p class="section-subtitle">إجابات سريعة على الأسئلة الأكثر شيوعاً</p>
+            </div>
+
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ هل أحتاج لخبرة سابقة؟
+                    </h3>
+                    <p>لا، دوراتنا مصممة للمبتدئين والمحترفين على حد سواء. نبدأ من الأساسيات ونتدرج حتى المستويات
+                        المتقدمة.</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ كم تستغرق الدورة؟</h3>
+                    <p>مدة الدورة الأساسية 3 أشهر، مع إمكانية الاستمرار في البرامج المتقدمة. يمكنك التعلم بالسرعة التي
+                        تناسبك.</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ هل الدورات عبر
+                        الإنترنت؟</h3>
+                    <p>نعم، جميع دوراتنا متاحة عبر الإنترنت مع جلسات مباشرة وتسجيلات يمكنك مشاهدتها في أي وقت.</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ هل هناك ضمان استرداد؟
+                    </h3>
+                    <p>نعم، نقدم ضمان استرداد كامل خلال 14 يوماً إذا لم تكن راضياً عن الدورة لأي سبب.</p>
+                </div>
+
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ كم أحتاج من رأس المال
+                        للبدء؟</h3>
+                    <p>يمكنك البدء بحساب تجريبي مجاني للتدريب. للتداول الحقيقي، ننصح بالبدء بمبلغ صغير حسب إمكانياتك.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">❓ هل سأحصل على دعم بعد
+                        الدورة؟</h3>
+                    <p>بالتأكيد! تحصل على دعم مستمر من المدربة زينب والمجتمع حتى بعد انتهاء الدورة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--gradient-primary); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white); font-size: var(--text-4xl); margin-bottom: var(--spacing-md);">هل أنت مستعد
+                للبدء؟</h2>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: var(--text-xl); margin-bottom: var(--spacing-xl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                لا تتردد في التواصل معنا اليوم وابدأ رحلتك نحو النجاح المالي
+            </p>
+            <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap;">
+                <a href="#contactForm" class="btn btn-primary">أرسل رسالة</a>
+                <a href="resources.html" class="btn btn-secondary">احصل على موارد مجانية</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>المدربة زينب</h3>
+                    <p>خبيرة في التداول والاستثمار، مكرسة لتعليم الآخرين كيفية تحقيق النجاح المالي من خلال التداول الذكي
+                        والمسؤول.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدربة</a></li>
+                        <li><a href="students.html">المتدربين</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>الموارد</h3>
+                    <ul>
+                        <li><a href="resources.html">موارد مجانية</a></li>
+                        <li><a href="testimonials.html">آراء الطلاب</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li>📧 info@zainabtrading.com</li>
+                        <li>📱 +966 XX XXX XXXX</li>
+                        <li>📍 الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 المدربة زينب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

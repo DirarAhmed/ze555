@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="تعرف على المدربة زينب - خبيرة التداول مع أكثر من 8 سنوات من الخبرة في الأسواق المالية">
+    <title>عن المدربة زينب - خبيرة التداول والاستثمار</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .navbar-menu,
+        .hero-buttons {
+            flex-direction: row-reverse;
+        }
+
+        .about-hero {
+            background: var(--gradient-primary);
+            padding: 120px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-3xl);
+            align-items: center;
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .about-image {
+            width: 100%;
+            max-width: 400px;
+            height: 500px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-xl);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 120px;
+            margin: 0 auto;
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .timeline {
+            position: relative;
+            padding: var(--spacing-lg) 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            right: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--gradient-primary);
+            border-radius: var(--radius-full);
+        }
+
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            margin-bottom: var(--spacing-xl);
+            position: relative;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            right: 50%;
+            top: 30px;
+            width: 20px;
+            height: 20px;
+            background: var(--accent-700);
+            border-radius: var(--radius-full);
+            transform: translateX(50%);
+            box-shadow: 0 0 0 4px var(--white), 0 0 0 8px var(--accent-700);
+        }
+
+        .timeline-content {
+            background: var(--white);
+            padding: var(--spacing-xl);
+            border-radius: var(--radius-xl);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            grid-column: 2;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            grid-column: 1;
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline::before {
+                right: 20px;
+            }
+
+            .timeline-item {
+                grid-template-columns: 1fr;
+                padding-right: 50px;
+            }
+
+            .timeline-item::after {
+                right: 11px;
+                transform: none;
+            }
+
+            .timeline-item:nth-child(even) .timeline-content,
+            .timeline-item:nth-child(odd) .timeline-content {
+                grid-column: 1;
+            }
+
+            .navbar-menu {
+                right: -100%;
+                left: auto;
+            }
+
+            .navbar-menu.active {
+                right: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">المدربة زينب</div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html" class="active">عن المدربة</a></li>
+                <li><a href="students.html">المتدربين</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="resources.html">موارد مجانية</a></li>
+                <li><a href="testimonials.html">آراء الطلاب</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>تعرف على المدربة زينب</h1>
+            <p style="font-size: var(--text-xl); max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                رحلة من الشغف والتفاني في تعليم فن التداول
+            </p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    👩‍💼
+                </div>
+                <div>
+                    <h2 style="margin-bottom: var(--spacing-md);">مرحباً، أنا زينب</h2>
+                    <p style="font-size: var(--text-lg); line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        خبيرة في التداول والاستثمار مع أكثر من 8 سنوات من الخبرة في الأسواق المالية. بدأت رحلتي في عالم
+                        التداول من الصفر، وواجهت العديد من التحديات والصعوبات التي علمتني دروساً قيمة.
+                    </p>
+                    <p style="font-size: var(--text-lg); line-height: 1.8; margin-bottom: var(--spacing-md);">
+                        اليوم، شغفي هو مساعدة الآخرين على تجنب الأخطاء التي وقعت فيها وتوجيههم نحو النجاح في عالم
+                        التداول. أؤمن بأن التعليم الصحيح والإرشاد المناسب يمكن أن يحول أي شخص إلى متداول ناجح.
+                    </p>
+                    <div class="grid grid-2" style="margin-top: var(--spacing-xl);">
+                        <div>
+                            <h4 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">✓ أكثر من 500
+                                متدرب ناجح</h4>
+                            <h4 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">✓ 8+ سنوات خبرة
+                                في التداول</h4>
+                        </div>
+                        <div>
+                            <h4 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">✓ شهادات معتمدة
+                                دولياً</h4>
+                            <h4 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">✓ نسبة نجاح 95%
+                            </h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">فلسفتي في التعليم</h2>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3 class="card-title">التعليم المبسط</h3>
+                    <p class="card-text">أؤمن بتبسيط المفاهيم المعقدة وجعل التداول سهل الفهم للجميع، بغض النظر عن مستوى
+                        الخبرة</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💪</div>
+                    <h3 class="card-title">التطبيق العملي</h3>
+                    <p class="card-text">التركيز على التطبيق العملي والتدريب الفعلي بدلاً من النظريات المجردة فقط</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🤝</div>
+                    <h3 class="card-title">الدعم المستمر</h3>
+                    <p class="card-text">أكون بجانب طلابي في كل خطوة من رحلتهم، مقدمة الدعم والإرشاد المستمر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">رحلتي المهنية</h2>
+                <p class="section-subtitle">من البداية إلى النجاح</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">2016 - البداية</h3>
+                        <h4 style="margin-bottom: var(--spacing-sm);">دخول عالم التداول</h4>
+                        <p>بدأت رحلتي في التداول كمتداولة مبتدئة، متعلمة من تجاربي الشخصية والأخطاء التي واجهتها</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">2018 - التطور</h3>
+                        <h4 style="margin-bottom: var(--spacing-sm);">الحصول على الشهادات المهنية</h4>
+                        <p>حصلت على شهادات معتمدة في التحليل الفني والمالي من مؤسسات دولية مرموقة</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">2020 - بداية التدريب
+                        </h3>
+                        <h4 style="margin-bottom: var(--spacing-sm);">أول دورة تدريبية</h4>
+                        <p>بدأت في تدريب الآخرين ومشاركة خبراتي، مع مجموعة صغيرة من الطلاب المتحمسين</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">2022 - التوسع</h3>
+                        <h4 style="margin-bottom: var(--spacing-sm);">إطلاق الأكاديمية</h4>
+                        <p>أطلقت أكاديميتي الخاصة للتداول مع برامج تدريبية شاملة ومتنوعة</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--secondary-700); margin-bottom: var(--spacing-sm);">2024 - النجاح</h3>
+                        <h4 style="margin-bottom: var(--spacing-sm);">أكثر من 500 متدرب ناجح</h4>
+                        <p>فخورة بمساعدة مئات الأشخاص على تحقيق أهدافهم المالية من خلال التداول</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">الشهادات والمؤهلات</h2>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3 class="card-title">📜 محلل فني معتمد (CTA)</h3>
+                    <p class="card-text">شهادة معتمدة في التحليل الفني من الاتحاد الدولي للمحللين الفنيين</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">📜 مستشار مالي معتمد (CFA)</h3>
+                    <p class="card-text">شهادة المحلل المالي المعتمد من معهد CFA</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">📜 خبير في إدارة المخاطر</h3>
+                    <p class="card-text">شهادة متقدمة في إدارة المخاطر المالية</p>
+                </div>
+                <div class="card">
+                    <h3 class="card-title">📜 مدرب معتمد</h3>
+                    <p class="card-text">شهادة في التدريب والتطوير المهني</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--gradient-primary); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white); font-size: var(--text-4xl); margin-bottom: var(--spacing-md);">هل أنت مستعد
+                للبدء؟</h2>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: var(--text-xl); margin-bottom: var(--spacing-xl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                انضم إلى برامجي التدريبية وابدأ رحلتك نحو النجاح المالي</p>
+            <a href="contact.html" class="btn btn-primary">تواصل معي الآن</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>المدربة زينب</h3>
+                    <p>خبيرة في التداول والاستثمار، مكرسة لتعليم الآخرين كيفية تحقيق النجاح المالي من خلال التداول الذكي
+                        والمسؤول.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدربة</a></li>
+                        <li><a href="students.html">المتدربين</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>الموارد</h3>
+                    <ul>
+                        <li><a href="resources.html">موارد مجانية</a></li>
+                        <li><a href="testimonials.html">آراء الطلاب</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li>📧 info@zainabtrading.com</li>
+                        <li>📱 +966 XX XXX XXXX</li>
+                        <li>📍 الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 المدربة زينب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

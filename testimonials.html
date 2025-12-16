@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="آراء وتقييمات طلاب المدربة زينب - اقرأ تجارب المتدربين الحقيقية">
+    <title>آراء الطلاب - المدربة زينب</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .navbar-menu {
+            flex-direction: row-reverse;
+        }
+
+        .page-hero {
+            background: var(--gradient-primary);
+            padding: 120px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .rating-summary {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            padding: var(--spacing-3xl);
+            box-shadow: var(--shadow-xl);
+            text-align: center;
+            max-width: 600px;
+            margin: -60px auto var(--spacing-3xl);
+            position: relative;
+            z-index: 10;
+        }
+
+        .rating-number {
+            font-size: 80px;
+            font-weight: 700;
+            background: var(--gradient-primary);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            line-height: 1;
+        }
+
+        .rating-stars {
+            font-size: var(--text-4xl);
+            color: var(--accent-700);
+            margin: var(--spacing-md) 0;
+        }
+
+        .rating-breakdown {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            margin-top: var(--spacing-xl);
+        }
+
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-md);
+        }
+
+        .rating-bar-label {
+            min-width: 80px;
+            font-weight: 600;
+        }
+
+        .rating-bar-fill {
+            flex: 1;
+            height: 10px;
+            background: var(--gray-200);
+            border-radius: var(--radius-full);
+            overflow: hidden;
+        }
+
+        .rating-bar-inner {
+            height: 100%;
+            background: var(--gradient-accent);
+            border-radius: var(--radius-full);
+            transition: width var(--transition-slow);
+        }
+
+        .rating-bar-count {
+            min-width: 50px;
+            text-align: left;
+            color: var(--gray-600);
+        }
+
+        @media (max-width: 768px) {
+            .navbar-menu {
+                right: -100%;
+                left: auto;
+            }
+
+            .navbar-menu.active {
+                right: 0;
+            }
+
+            .rating-summary {
+                margin: -40px var(--spacing-md) var(--spacing-xl);
+                padding: var(--spacing-xl);
+            }
+
+            .rating-number {
+                font-size: 60px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">المدربة زينب</div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المدربة</a></li>
+                <li><a href="students.html">المتدربين</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="resources.html">موارد مجانية</a></li>
+                <li><a href="testimonials.html" class="active">آراء الطلاب</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>آراء الطلاب</h1>
+            <p style="font-size: var(--text-xl); max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                اقرأ تجارب حقيقية من طلاب حققوا النجاح معنا
+            </p>
+        </div>
+    </section>
+
+    <!-- Rating Summary -->
+    <div class="container">
+        <div class="rating-summary">
+            <div class="rating-number">4.9</div>
+            <div class="rating-stars">⭐⭐⭐⭐⭐</div>
+            <p style="font-size: var(--text-xl); color: var(--gray-700); margin-bottom: var(--spacing-md);">
+                <strong>ممتاز</strong> بناءً على 487 تقييم
+            </p>
+
+            <div class="rating-breakdown">
+                <div class="rating-bar">
+                    <span class="rating-bar-label">5 نجوم</span>
+                    <div class="rating-bar-fill">
+                        <div class="rating-bar-inner" style="width: 92%;"></div>
+                    </div>
+                    <span class="rating-bar-count">448</span>
+                </div>
+                <div class="rating-bar">
+                    <span class="rating-bar-label">4 نجوم</span>
+                    <div class="rating-bar-fill">
+                        <div class="rating-bar-inner" style="width: 6%;"></div>
+                    </div>
+                    <span class="rating-bar-count">29</span>
+                </div>
+                <div class="rating-bar">
+                    <span class="rating-bar-label">3 نجوم</span>
+                    <div class="rating-bar-fill">
+                        <div class="rating-bar-inner" style="width: 2%;"></div>
+                    </div>
+                    <span class="rating-bar-count">10</span>
+                </div>
+                <div class="rating-bar">
+                    <span class="rating-bar-label">2 نجوم</span>
+                    <div class="rating-bar-fill">
+                        <div class="rating-bar-inner" style="width: 0%;"></div>
+                    </div>
+                    <span class="rating-bar-count">0</span>
+                </div>
+                <div class="rating-bar">
+                    <span class="rating-bar-label">نجمة واحدة</span>
+                    <div class="rating-bar-fill">
+                        <div class="rating-bar-inner" style="width: 0%;"></div>
+                    </div>
+                    <span class="rating-bar-count">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"المدربة زينب غيرت حياتي بالكامل! كنت أعمل في وظيفة تقليدية براتب محدود،
+                        والآن أحقق دخلاً إضافياً ممتازاً من التداول. شرحها واضح وبسيط، وتهتم بكل طالب بشكل شخصي. شكراً
+                        من القلب!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">أ.م</div>
+                        <div class="testimonial-info">
+                            <h4>أحمد محمد العلي</h4>
+                            <p>متداول منذ سنة</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"أفضل قرار اتخذته هو الانضمام لدورات المدربة زينب. التدريب العملي والدعم
+                        المستمر ساعداني على تجاوز مخاوفي والبدء بثقة. الآن أتداول يومياً وأحقق نتائج رائعة!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">س.ع</div>
+                        <div class="testimonial-info">
+                            <h4>سارة علي الخالدي</h4>
+                            <p>متدربة منذ 9 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"المحتوى التعليمي منظم بشكل ممتاز ومناسب لجميع المستويات. بدأت من الصفر
+                        وخلال 6 أشهر أصبحت قادراً على تحليل السوق واتخاذ قرارات تداول ذكية. المدربة زينب محترفة حقاً!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">خ.ي</div>
+                        <div class="testimonial-info">
+                            <h4>خالد يوسف السعيد</h4>
+                            <p>متداول محترف</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"كنت متردداً في البداية، لكن بعد الدورة التجريبية المجانية قررت
+                        الانضمام. لم أندم أبداً! تعلمت استراتيجيات عملية وحققت أول ربح لي في الشهر الثاني. شكراً للمدربة
+                        زينب!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ف.ح</div>
+                        <div class="testimonial-info">
+                            <h4>فهد حسن المطيري</h4>
+                            <p>متدرب جديد</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"الدعم المستمر والمجتمع النشط من أفضل ما يميز هذه الأكاديمية. دائماً
+                        هناك من يساعدك ويجيب على أسئلتك. المدربة زينب متفانية جداً في تعليم طلابها."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ن.ع</div>
+                        <div class="testimonial-info">
+                            <h4>نورة عبدالله</h4>
+                            <p>متدربة منذ 3 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"جربت عدة دورات قبل هذه، لكن لم أجد مثل هذا الشرح الواضح والتطبيق
+                        العملي. المدربة زينب تشرح بطريقة سهلة ومفهومة للجميع. أنصح بشدة!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">م.ر</div>
+                        <div class="testimonial-info">
+                            <h4>محمد راشد القحطاني</h4>
+                            <p>متداول منذ 8 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"التداول كان حلماً بعيداً بالنسبة لي، لكن المدربة زينب جعلته حقيقة.
+                        تعلمت كيف أحلل السوق، أدير المخاطر، وأحقق أرباحاً ثابتة. ممتنة جداً!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ه.س</div>
+                        <div class="testimonial-info">
+                            <h4>هند سعد العتيبي</h4>
+                            <p>متدربة منذ 5 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"الاستثمار في هذه الدورة كان من أفضل قراراتي المالية. تعلمت مهارات ستبقى
+                        معي مدى الحياة. المدربة زينب ليست فقط معلمة، بل ملهمة حقيقية!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ع.خ</div>
+                        <div class="testimonial-info">
+                            <h4>عبدالعزيز خالد</h4>
+                            <p>متداول متقدم</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"كنت خائفة من المخاطرة، لكن المدربة زينب علمتني كيف أدير المخاطر بذكاء.
+                        الآن أتداول بثقة وراحة بال. الدورة تستحق كل ريال دفعته!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ل.م</div>
+                        <div class="testimonial-info">
+                            <h4>لمى محمد الدوسري</h4>
+                            <p>متدربة منذ 4 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"المدربة زينب صبورة جداً وتشرح بطريقة مبسطة. حتى المفاهيم المعقدة أصبحت
+                        سهلة الفهم. بعد 3 أشهر فقط، بدأت أرى نتائج إيجابية في تداولاتي!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ت.ع</div>
+                        <div class="testimonial-info">
+                            <h4>تركي عبدالرحمن</h4>
+                            <p>متدرب جديد</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"أفضل ما في الدورة هو التطبيق العملي. لا نظريات فقط، بل تدريب حقيقي على
+                        حسابات تجريبية ثم الانتقال للحسابات الحقيقية بثقة. شكراً للمدربة زينب!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ر.ف</div>
+                        <div class="testimonial-info">
+                            <h4>ريم فيصل الشمري</h4>
+                            <p>متدربة منذ 7 أشهر</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"المجتمع الذي بنته المدربة زينب رائع! نتشارك الأفكار، نتعلم من بعضنا،
+                        وندعم بعضنا البعض. هذا أكثر من مجرد دورة تدريبية، إنها عائلة!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">ب.س</div>
+                        <div class="testimonial-info">
+                            <h4>بدر سليمان العنزي</h4>
+                            <p>متداول منذ سنة</p>
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Testimonials -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">شهادات فيديو</h2>
+                <p class="section-subtitle">استمع لقصص النجاح مباشرة من الطلاب</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div
+                        style="background: var(--gradient-primary); height: 200px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 60px; margin-bottom: var(--spacing-md);">
+                        ▶️
+                    </div>
+                    <h3>قصة نجاح أحمد</h3>
+                    <p>كيف حقق أحمد 180% نمو في 6 أشهر</p>
+                </div>
+                <div class="card">
+                    <div
+                        style="background: var(--gradient-primary); height: 200px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 60px; margin-bottom: var(--spacing-md);">
+                        ▶️
+                    </div>
+                    <h3>رحلة سارة</h3>
+                    <p>من الخوف إلى الثقة في التداول</p>
+                </div>
+                <div class="card">
+                    <div
+                        style="background: var(--gradient-primary); height: 200px; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; font-size: 60px; margin-bottom: var(--spacing-md);">
+                        ▶️
+                    </div>
+                    <h3>تجربة خالد</h3>
+                    <p>كيف أصبح متداولاً محترفاً</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--gradient-primary); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white); font-size: var(--text-4xl); margin-bottom: var(--spacing-md);">كن التالي في
+                قصص النجاح</h2>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: var(--text-xl); margin-bottom: var(--spacing-xl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                انضم إلى مئات المتدربين الذين حققوا أهدافهم المالية
+            </p>
+            <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary">ابدأ رحلتك الآن</a>
+                <a href="students.html" class="btn btn-secondary">شاهد قصص النجاح</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>المدربة زينب</h3>
+                    <p>خبيرة في التداول والاستثمار، مكرسة لتعليم الآخرين كيفية تحقيق النجاح المالي من خلال التداول الذكي
+                        والمسؤول.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدربة</a></li>
+                        <li><a href="students.html">المتدربين</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>الموارد</h3>
+                    <ul>
+                        <li><a href="resources.html">موارد مجانية</a></li>
+                        <li><a href="testimonials.html">آراء الطلاب</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li>📧 info@zainabtrading.com</li>
+                        <li>📱 +966 XX XXX XXXX</li>
+                        <li>📍 الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 المدربة زينب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

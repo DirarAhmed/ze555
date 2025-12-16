@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="قصص نجاح المتدربين مع المدربة زينب - اكتشف كيف حقق طلابنا النجاح في عالم التداول">
+    <title>المتدربون الناجحون - المدربة زينب</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .navbar-menu {
+            flex-direction: row-reverse;
+        }
+
+        .page-hero {
+            background: var(--gradient-primary);
+            padding: 120px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .student-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            transition: all var(--transition-base);
+        }
+
+        .student-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-2xl);
+        }
+
+        .student-header {
+            background: var(--gradient-primary);
+            padding: var(--spacing-xl);
+            text-align: center;
+            color: var(--white);
+        }
+
+        .student-avatar {
+            width: 100px;
+            height: 100px;
+            background: var(--white);
+            border-radius: var(--radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: var(--text-4xl);
+            margin: 0 auto var(--spacing-md);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .student-body {
+            padding: var(--spacing-xl);
+        }
+
+        .achievement-badge {
+            display: inline-block;
+            background: var(--gradient-accent);
+            color: var(--primary-900);
+            padding: var(--spacing-xs) var(--spacing-md);
+            border-radius: var(--radius-full);
+            font-weight: 600;
+            font-size: var(--text-sm);
+            margin: var(--spacing-xs);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: var(--spacing-md);
+            background: var(--gray-50);
+            border-radius: var(--radius-lg);
+        }
+
+        .stat-value {
+            font-size: var(--text-2xl);
+            font-weight: 700;
+            color: var(--secondary-700);
+            display: block;
+        }
+
+        .stat-label {
+            font-size: var(--text-sm);
+            color: var(--gray-600);
+        }
+
+        @media (max-width: 768px) {
+            .navbar-menu {
+                right: -100%;
+                left: auto;
+            }
+
+            .navbar-menu.active {
+                right: 0;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">المدربة زينب</div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المدربة</a></li>
+                <li><a href="students.html" class="active">المتدربين</a></li>
+                <li><a href="blog.html">المدونة</a></li>
+                <li><a href="resources.html">موارد مجانية</a></li>
+                <li><a href="testimonials.html">آراء الطلاب</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>قصص نجاح ملهمة</h1>
+            <p style="font-size: var(--text-xl); max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                تعرف على المتدربين الذين غيروا حياتهم المالية معنا
+            </p>
+        </div>
+    </section>
+
+    <!-- Success Stats -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="grid grid-4">
+                <div class="text-center">
+                    <h3 class="text-gradient" style="font-size: var(--text-5xl); margin-bottom: var(--spacing-sm);">500+
+                    </h3>
+                    <p style="font-size: var(--text-lg); color: var(--gray-700); font-weight: 600;">متدرب ناجح</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-gradient" style="font-size: var(--text-5xl); margin-bottom: var(--spacing-sm);">95%
+                    </h3>
+                    <p style="font-size: var(--text-lg); color: var(--gray-700); font-weight: 600;">نسبة النجاح</p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-gradient" style="font-size: var(--text-5xl); margin-bottom: var(--spacing-sm);">85%
+                    </h3>
+                    <p style="font-size: var(--text-lg); color: var(--gray-700); font-weight: 600;">يحققون أرباح شهرية
+                    </p>
+                </div>
+                <div class="text-center">
+                    <h3 class="text-gradient" style="font-size: var(--text-5xl); margin-bottom: var(--spacing-sm);">
+                        4.9/5</h3>
+                    <p style="font-size: var(--text-lg); color: var(--gray-700); font-weight: 600;">تقييم الطلاب</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Students -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">متدربون متميزون</h2>
+                <p class="section-subtitle">قصص نجاح حقيقية من طلاب حققوا أهدافهم</p>
+            </div>
+
+            <div class="grid grid-2" style="margin-bottom: var(--spacing-3xl);">
+                <div class="student-card">
+                    <div class="student-header">
+                        <div class="student-avatar">👨‍💼</div>
+                        <h3 style="color: var(--white); margin-bottom: var(--spacing-xs);">أحمد محمد العلي</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin: 0;">متداول محترف</p>
+                    </div>
+                    <div class="student-body">
+                        <p style="font-size: var(--text-lg); margin-bottom: var(--spacing-md);">
+                            "بدأت من الصفر بدون أي خبرة في التداول. بعد 6 أشهر من التدريب مع المدربة زينب، أصبحت
+                            متداولاً واثقاً وأحقق أرباحاً ثابتة شهرياً."
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-value">+180%</span>
+                                <span class="stat-label">نمو الحساب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">6</span>
+                                <span class="stat-label">أشهر تدريب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">85%</span>
+                                <span class="stat-label">نسبة النجاح</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: var(--spacing-md);">
+                            <span class="achievement-badge">🏆 متداول العام</span>
+                            <span class="achievement-badge">⭐ أفضل أداء</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-header">
+                        <div class="student-avatar">👩‍💼</div>
+                        <h3 style="color: var(--white); margin-bottom: var(--spacing-xs);">سارة أحمد الخالدي</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin: 0;">متداولة يومية</p>
+                    </div>
+                    <div class="student-body">
+                        <p style="font-size: var(--text-lg); margin-bottom: var(--spacing-md);">
+                            "كنت أخاف من المخاطرة، لكن المدربة زينب علمتني كيفية إدارة المخاطر بذكاء. الآن أتداول بثقة
+                            وأحقق دخلاً إضافياً ممتازاً."
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-value">+250%</span>
+                                <span class="stat-label">عائد الاستثمار</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">9</span>
+                                <span class="stat-label">أشهر تدريب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">90%</span>
+                                <span class="stat-label">نسبة الربح</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: var(--spacing-md);">
+                            <span class="achievement-badge">💎 متداولة متميزة</span>
+                            <span class="achievement-badge">📈 نمو مستمر</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-header">
+                        <div class="student-avatar">👨‍💻</div>
+                        <h3 style="color: var(--white); margin-bottom: var(--spacing-xs);">خالد يوسف السعيد</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin: 0;">متداول سوينج</p>
+                    </div>
+                    <div class="student-body">
+                        <p style="font-size: var(--text-lg); margin-bottom: var(--spacing-md);">
+                            "التدريب العملي والاستراتيجيات الواضحة ساعدتني على تحويل التداول من هواية إلى مصدر دخل
+                            رئيسي. شكراً للمدربة زينب!"
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-value">+320%</span>
+                                <span class="stat-label">نمو رأس المال</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">12</span>
+                                <span class="stat-label">شهر خبرة</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">88%</span>
+                                <span class="stat-label">صفقات ناجحة</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: var(--spacing-md);">
+                            <span class="achievement-badge">🎯 دقة عالية</span>
+                            <span class="achievement-badge">💰 أرباح ثابتة</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="student-card">
+                    <div class="student-header">
+                        <div class="student-avatar">👩‍🎓</div>
+                        <h3 style="color: var(--white); margin-bottom: var(--spacing-xs);">نورة عبدالله المطيري</h3>
+                        <p style="color: rgba(255,255,255,0.9); margin: 0;">متداولة مبتدئة</p>
+                    </div>
+                    <div class="student-body">
+                        <p style="font-size: var(--text-lg); margin-bottom: var(--spacing-md);">
+                            "بدأت منذ 3 أشهر فقط، والنتائج مذهلة! الشرح الواضح والدعم المستمر جعلا رحلتي سهلة وممتعة.
+                            أنصح الجميع بالانضمام."
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <span class="stat-value">+95%</span>
+                                <span class="stat-label">نمو الحساب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">3</span>
+                                <span class="stat-label">أشهر تدريب</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">78%</span>
+                                <span class="stat-label">معدل النجاح</span>
+                            </div>
+                        </div>
+                        <div style="margin-top: var(--spacing-md);">
+                            <span class="achievement-badge">🌟 نجمة صاعدة</span>
+                            <span class="achievement-badge">🚀 تقدم سريع</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section class="section" style="background: var(--gray-50);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">مجتمع المتدربين</h2>
+                <p class="section-subtitle">انضم إلى مجتمع نشط من المتداولين الناجحين</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="card">
+                    <div class="card-icon">💬</div>
+                    <h3 class="card-title">مجموعة دعم حصرية</h3>
+                    <p class="card-text">تواصل مع زملائك المتدربين، شارك الأفكار، واستفد من تجارب الآخرين</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">📊</div>
+                    <h3 class="card-title">جلسات تحليل مباشرة</h3>
+                    <p class="card-text">شارك في جلسات تحليل السوق المباشرة مع المدربة زينب والمتدربين</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3 class="card-title">ورش عمل شهرية</h3>
+                    <p class="card-text">احضر ورش عمل متقدمة لتطوير مهاراتك وتعلم استراتيجيات جديدة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" style="background: var(--gradient-primary); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white); font-size: var(--text-4xl); margin-bottom: var(--spacing-md);">كن واحداً من
+                قصص النجاح</h2>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: var(--text-xl); margin-bottom: var(--spacing-xl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                انضم إلى مئات المتدربين الذين حققوا أهدافهم المالية
+            </p>
+            <div style="display: flex; gap: var(--spacing-md); justify-content: center; flex-wrap: wrap;">
+                <a href="contact.html" class="btn btn-primary">ابدأ رحلتك الآن</a>
+                <a href="testimonials.html" class="btn btn-secondary">اقرأ المزيد من الآراء</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>المدربة زينب</h3>
+                    <p>خبيرة في التداول والاستثمار، مكرسة لتعليم الآخرين كيفية تحقيق النجاح المالي من خلال التداول الذكي
+                        والمسؤول.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدربة</a></li>
+                        <li><a href="students.html">المتدربين</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>الموارد</h3>
+                    <ul>
+                        <li><a href="resources.html">موارد مجانية</a></li>
+                        <li><a href="testimonials.html">آراء الطلاب</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li>📧 info@zainabtrading.com</li>
+                        <li>📱 +966 XX XXX XXXX</li>
+                        <li>📍 الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 المدربة زينب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

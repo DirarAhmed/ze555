@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مدونة المدربة زينب - مقالات ونصائح حول التداول والاستثمار">
+    <title>المدونة - المدربة زينب</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            direction: rtl;
+            text-align: right;
+        }
+
+        .navbar-menu {
+            flex-direction: row-reverse;
+        }
+
+        .page-hero {
+            background: var(--gradient-primary);
+            padding: 120px 0 80px;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .blog-card {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-base);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-xl);
+        }
+
+        .blog-image {
+            width: 100%;
+            height: 200px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        .blog-content {
+            padding: var(--spacing-xl);
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .blog-meta {
+            display: flex;
+            gap: var(--spacing-md);
+            margin-bottom: var(--spacing-md);
+            font-size: var(--text-sm);
+            color: var(--gray-500);
+            flex-wrap: wrap;
+        }
+
+        .blog-category {
+            background: var(--secondary-700);
+            color: var(--white);
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius-md);
+            font-size: var(--text-xs);
+            font-weight: 600;
+        }
+
+        .blog-title {
+            font-size: var(--text-2xl);
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-800);
+        }
+
+        .blog-excerpt {
+            color: var(--gray-600);
+            line-height: 1.8;
+            margin-bottom: var(--spacing-md);
+            flex: 1;
+        }
+
+        .read-more {
+            color: var(--secondary-700);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: var(--spacing-xs);
+            transition: gap var(--transition-base);
+        }
+
+        .read-more:hover {
+            gap: var(--spacing-sm);
+        }
+
+        .featured-post {
+            background: var(--white);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-xl);
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin-bottom: var(--spacing-3xl);
+        }
+
+        .featured-image {
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 120px;
+            min-height: 400px;
+        }
+
+        .featured-content {
+            padding: var(--spacing-3xl);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        @media (max-width: 768px) {
+            .navbar-menu {
+                right: -100%;
+                left: auto;
+            }
+
+            .navbar-menu.active {
+                right: 0;
+            }
+
+            .featured-post {
+                grid-template-columns: 1fr;
+            }
+
+            .featured-content {
+                padding: var(--spacing-xl);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">المدربة زينب</div>
+            <button class="navbar-toggle" id="navbarToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">عن المدربة</a></li>
+                <li><a href="students.html">المتدربين</a></li>
+                <li><a href="blog.html" class="active">المدونة</a></li>
+                <li><a href="resources.html">موارد مجانية</a></li>
+                <li><a href="testimonials.html">آراء الطلاب</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>مدونة التداول</h1>
+            <p style="font-size: var(--text-xl); max-width: 700px; margin: 0 auto; color: rgba(255,255,255,0.9);">
+                مقالات ونصائح قيمة لتطوير مهاراتك في التداول
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Post -->
+    <section class="section">
+        <div class="container">
+            <div class="featured-post">
+                <div class="featured-image">📊</div>
+                <div class="featured-content">
+                    <span class="blog-category">مقال مميز</span>
+                    <h2 style="margin: var(--spacing-md) 0;">دليل المبتدئين الشامل للتداول الناجح</h2>
+                    <div class="blog-meta">
+                        <span>📅 10 ديسمبر 2024</span>
+                        <span>⏱️ 15 دقيقة قراءة</span>
+                    </div>
+                    <p style="font-size: var(--text-lg); line-height: 1.8; margin-bottom: var(--spacing-xl);">
+                        إذا كنت مبتدئاً في عالم التداول، فهذا الدليل الشامل سيأخذك خطوة بخطوة من الأساسيات إلى
+                        الاستراتيجيات المتقدمة. تعلم كيفية بناء أساس قوي لمسيرتك في التداول.
+                    </p>
+                    <a href="#" class="read-more">اقرأ المزيد ←</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أحدث المقالات</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="blog-card">
+                    <div class="blog-image">📈</div>
+                    <div class="blog-content">
+                        <span class="blog-category">استراتيجيات</span>
+                        <h3 class="blog-title">أفضل 5 استراتيجيات للتداول اليومي</h3>
+                        <div class="blog-meta">
+                            <span>📅 5 ديسمبر 2024</span>
+                            <span>⏱️ 10 دقائق</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            اكتشف الاستراتيجيات الأكثر فعالية للتداول اليومي التي يستخدمها المحترفون لتحقيق أرباح ثابتة
+                            في الأسواق المتقلبة.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">💰</div>
+                    <div class="blog-content">
+                        <span class="blog-category">إدارة المخاطر</span>
+                        <h3 class="blog-title">كيف تحمي رأس مالك من الخسائر الكبيرة</h3>
+                        <div class="blog-meta">
+                            <span>📅 1 ديسمبر 2024</span>
+                            <span>⏱️ 12 دقيقة</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            تعلم أهم قواعد إدارة المخاطر التي ستساعدك على حماية رأس مالك وتحقيق نمو مستدام في حسابك
+                            التداولي.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">🧠</div>
+                    <div class="blog-content">
+                        <span class="blog-category">علم النفس</span>
+                        <h3 class="blog-title">التغلب على الخوف والطمع في التداول</h3>
+                        <div class="blog-meta">
+                            <span>📅 28 نوفمبر 2024</span>
+                            <span>⏱️ 8 دقائق</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            العواطف هي أكبر عدو للمتداول. تعرف على كيفية السيطرة على مشاعرك واتخاذ قرارات تداول عقلانية
+                            ومدروسة.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">📊</div>
+                    <div class="blog-content">
+                        <span class="blog-category">تحليل فني</span>
+                        <h3 class="blog-title">فهم المؤشرات الفنية الأساسية</h3>
+                        <div class="blog-meta">
+                            <span>📅 25 نوفمبر 2024</span>
+                            <span>⏱️ 15 دقيقة</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            دليل شامل لفهم واستخدام المؤشرات الفنية الأكثر شيوعاً مثل RSI و MACD والمتوسطات المتحركة في
+                            تحليلك.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">💡</div>
+                    <div class="blog-content">
+                        <span class="blog-category">نصائح</span>
+                        <h3 class="blog-title">10 أخطاء شائعة يجب تجنبها</h3>
+                        <div class="blog-meta">
+                            <span>📅 20 نوفمبر 2024</span>
+                            <span>⏱️ 7 دقائق</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            تعرف على الأخطاء الأكثر شيوعاً التي يقع فيها المتداولون المبتدئون وكيفية تجنبها لتسريع رحلتك
+                            نحو النجاح.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">🎯</div>
+                    <div class="blog-content">
+                        <span class="blog-category">خطط التداول</span>
+                        <h3 class="blog-title">كيف تبني خطة تداول ناجحة</h3>
+                        <div class="blog-meta">
+                            <span>📅 15 نوفمبر 2024</span>
+                            <span>⏱️ 12 دقيقة</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            خطة التداول هي خارطة طريقك للنجاح. تعلم كيفية إنشاء خطة تداول شخصية تناسب أهدافك وأسلوب
+                            حياتك.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">📉</div>
+                    <div class="blog-content">
+                        <span class="blog-category">تحليل السوق</span>
+                        <h3 class="blog-title">قراءة حركة السعر بدون مؤشرات</h3>
+                        <div class="blog-meta">
+                            <span>📅 10 نوفمبر 2024</span>
+                            <span>⏱️ 14 دقيقة</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            تعلم فن قراءة حركة السعر الخام وفهم سيكولوجية السوق من خلال الشموع اليابانية والدعم
+                            والمقاومة.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">⚡</div>
+                    <div class="blog-content">
+                        <span class="blog-category">أخبار السوق</span>
+                        <h3 class="blog-title">كيف تتداول أثناء الأخبار الاقتصادية</h3>
+                        <div class="blog-meta">
+                            <span>📅 5 نوفمبر 2024</span>
+                            <span>⏱️ 9 دقائق</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            الأخبار الاقتصادية يمكن أن تخلق فرصاً كبيرة أو مخاطر عالية. تعلم كيفية التعامل معها بذكاء
+                            وحذر.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+
+                <div class="blog-card">
+                    <div class="blog-image">🔍</div>
+                    <div class="blog-content">
+                        <span class="blog-category">تعليم</span>
+                        <h3 class="blog-title">الفرق بين التداول والاستثمار</h3>
+                        <div class="blog-meta">
+                            <span>📅 1 نوفمبر 2024</span>
+                            <span>⏱️ 6 دقائق</span>
+                        </div>
+                        <p class="blog-excerpt">
+                            هل أنت متداول أم مستثمر؟ فهم الفرق بينهما سيساعدك على اختيار الاستراتيجية المناسبة لأهدافك
+                            المالية.
+                        </p>
+                        <a href="#" class="read-more">اقرأ المزيد ←</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section" style="background: var(--gradient-primary); color: var(--white);">
+        <div class="container text-center">
+            <h2 style="color: var(--white); font-size: var(--text-4xl); margin-bottom: var(--spacing-md);">اشترك في
+                النشرة البريدية</h2>
+            <p
+                style="color: rgba(255,255,255,0.9); font-size: var(--text-xl); margin-bottom: var(--spacing-xl); max-width: 700px; margin-left: auto; margin-right: auto;">
+                احصل على أحدث المقالات والنصائح مباشرة في بريدك الإلكتروني
+            </p>
+            <div style="max-width: 500px; margin: 0 auto; display: flex; gap: var(--spacing-sm);">
+                <input type="email" placeholder="بريدك الإلكتروني" class="form-input" style="flex: 1;">
+                <button class="btn btn-primary">اشترك</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>المدربة زينب</h3>
+                    <p>خبيرة في التداول والاستثمار، مكرسة لتعليم الآخرين كيفية تحقيق النجاح المالي من خلال التداول الذكي
+                        والمسؤول.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="about.html">عن المدربة</a></li>
+                        <li><a href="students.html">المتدربين</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>الموارد</h3>
+                    <ul>
+                        <li><a href="resources.html">موارد مجانية</a></li>
+                        <li><a href="testimonials.html">آراء الطلاب</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <ul>
+                        <li>📧 info@zainabtrading.com</li>
+                        <li>📱 +966 XX XXX XXXX</li>
+                        <li>📍 الرياض، المملكة العربية السعودية</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 المدربة زينب. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
